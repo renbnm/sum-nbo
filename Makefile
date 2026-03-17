@@ -1,2 +1,2 @@
 all:
-	g++-o  sum-nbo.cpp -o sum-nbo
+	g++ sum-nbo.cpp -o sum-nbo
